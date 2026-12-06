@@ -1,0 +1,6 @@
+{
+  "name": "VERRE — Премиум оптика в Бишкеке",
+  "description": "Бутик авторских оправ из японского титана и итальянского ацетата с кабинетом оптометрии ZEISS на бульваре Эркиндик, 42 в Бишкеке.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
