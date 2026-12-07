@@ -158,14 +158,14 @@ export const TRANSLATIONS: Record<Language, TranslationDictionary> = {
       collection: 'Коллекция',
       atelier: 'Ателье ZEISS',
       boutique: 'Бутик',
-      boutiqueMobile: 'Бутик на Эркиндик',
+      boutiqueMobile: 'Бутик на Айтматова, 39',
       cart: 'Корзина',
       bookAppointment: 'Запись на приём',
       openMenu: 'Открыть меню',
       closeMenu: 'Закрыть меню',
     },
     hero: {
-      kicker: 'Бишкек · Бульвар Эркиндик, 42',
+      kicker: 'Бишкек · Проспект Чынгыза Айтматова, 39',
       title: 'Искусство точного зрения и тихой роскоши',
       description:
         'Кураторская коллекция оправ из японского титана и итальянского ацетата Mazzucchelli, дополненная кабинетом цифровой оптометрии ZEISS в центре Бишкека.',
@@ -233,23 +233,23 @@ export const TRANSLATIONS: Record<Language, TranslationDictionary> = {
     },
     boutique: {
       eyebrow: 'Флагманский бутик в Бишкеке',
-      title: 'Ждём вас под кронами бульвара Эркиндик',
+      title: 'Ждём вас на проспекте Чынгыза Айтматова, 39',
       description:
-        'Тихий особняк в историческом центре города, приватный зал для примерки редких оправ, свежесваренный эспрессо и бережная настройка заушников мастером.',
-      addressTitle: 'Бульвар Эркиндик, 42',
-      addressSub: 'Пересечение с ул. Токтогула · Удобная парковка со двора',
+        'Светлый особняк в престижном районе города, приватный зал для примерки редких оправ, свежесваренный эспрессо и бережная настройка заушников мастером.',
+      addressTitle: 'Проспект Чынгыза Айтматова, 39',
+      addressSub: 'Удобный заезд с проспекта · Собственная парковка для гостей',
       hoursTitle: 'Ежедневно · 10:00 – 20:00',
       hoursSub: 'Индивидуальная вечерняя примерка до 21:30 по запросу',
       phoneSub: 'WhatsApp, Telegram и прямая запись к оптометристу',
       bookVisit: 'Забронировать визит',
       callBoutique: 'Позвонить в бутик',
-      mapLabel: 'Google Карты · Бульвар Эркиндик, 42, Бишкек',
+      mapLabel: 'Google Карты · Проспект Чынгыза Айтматова, 39, Бишкек',
       mapModeAria: 'Режим карты',
       mapRoad: 'Карта',
       mapSatellite: 'Спутник',
       iframeTitle:
-        'Бутик оптики VERRE на Google Картах — Бишкек, бульвар Эркиндик, 42',
-      landmark: 'Ориентир: 2 минуты пешком от Дубового парка',
+        'Бутик оптики VERRE на Google Картах — Бишкек, проспект Чынгыза Айтматова, 39',
+      landmark: 'Ориентир: проспект Чынгыза Айтматова, 39',
       openMaps: 'Открыть маршрут в Google Картах',
     },
     pdp: {
@@ -262,7 +262,7 @@ export const TRANSLATIONS: Record<Language, TranslationDictionary> = {
       included: 'Включено',
       addToCartPrefix: 'Добавить в корзину',
       deliveryNote:
-        'Бесплатная доставка по Бишкеку или резерв на примерку на Эркиндик, 42',
+        'Бесплатная доставка по Бишкеку или резерв на примерку на Айтматова, 39',
     },
     cart: {
       dialogAria: 'Корзина покупок',
@@ -292,7 +292,7 @@ export const TRANSLATIONS: Record<Language, TranslationDictionary> = {
       orderConfirmed: (num) => `Заказ ${num} подтверждён`,
       thankYou: (name) => `Благодарим, ${name}`,
       confirmedBoutiqueNote:
-        'Выбранные оправы зарезервированы в бутике на бульваре Эркиндик, 42. Консультант свяжется с вами в течение 15 минут.',
+        'Выбранные оправы зарезервированы в бутике на проспекте Чынгыза Айтматова, 39. Консультант свяжется с вами в течение 15 минут.',
       confirmedCourierNote:
         'Менеджер бутика свяжется с вами в течение 15 минут для подтверждения удобного времени курьерской доставки по Бишкеку.',
       amountDue: 'Сумма к оплате',
@@ -300,7 +300,7 @@ export const TRANSLATIONS: Record<Language, TranslationDictionary> = {
     },
     appointment: {
       closeAria: 'Закрыть окно записи',
-      eyebrow: 'Бутик VERRE · Бульвар Эркиндик, 42',
+      eyebrow: 'Бутик VERRE · Проспект Чынгыза Айтматова, 39',
       title: 'Запись на приём и примерку',
       serviceLabel: 'Формат визита',
       services: [
@@ -319,12 +319,12 @@ export const TRANSLATIONS: Record<Language, TranslationDictionary> = {
       confirmedEyebrow: 'Запись подтверждена',
       confirmedTitle: (name) => `Ждём вас, ${name}`,
       dateTimeLabel: 'Дата и время:',
-      addressLine: 'Адрес: Бишкек, Бульвар Эркиндик, 42',
+      addressLine: 'Адрес: Бишкек, проспект Чынгыза Айтматова, 39',
       done: 'Готово',
     },
     footer: {
       tagline:
-        'Бутик оптики и кабинет ZEISS · Бишкек, Бульвар Эркиндик, 42',
+        'Бутик оптики и кабинет ZEISS · Бишкек, проспект Чынгыза Айтматова, 39',
       navAria: 'Навигация в подвале',
       collection: 'Коллекция оправ',
       atelier: 'Оптометрия ZEISS',
@@ -340,14 +340,14 @@ export const TRANSLATIONS: Record<Language, TranslationDictionary> = {
       collection: 'Топтом',
       atelier: 'ZEISS Ательеси',
       boutique: 'Бутик',
-      boutiqueMobile: 'Эркиндиктеги бутик',
+      boutiqueMobile: 'Айтматов 39 бутики',
       cart: 'Себет',
       bookAppointment: 'Кабыл алууга жазылуу',
       openMenu: 'Менюну ачуу',
       closeMenu: 'Менюну жабуу',
     },
     hero: {
-      kicker: 'Бишкек · Эркиндик бульвары, 42',
+      kicker: 'Бишкек · Чыңгыз Айтматов проспектиси, 39',
       title: 'Так көрүү өнөрү жана тынч салтанат',
       description:
         'Бишкектин чок ортосунда жапон титанынан жана италиялык Mazzucchelli ацетатынан жасалган автордук алкактар топтому, ошондой эле ZEISS санариптик оптометрия кабинети.',
@@ -415,23 +415,23 @@ export const TRANSLATIONS: Record<Language, TranslationDictionary> = {
     },
     boutique: {
       eyebrow: 'Бишкектеги флагмандык бутик',
-      title: 'Эркиндик бульварынын бак-дарагы алдында күтөбүз',
+      title: 'Чыңгыз Айтматов проспектиси, 39 дарегинде күтөбүз',
       description:
-        'Шаардын тарыхый борборундагы тынч имарат, сейрек кездешүүчү алкактарды ченөө залы, жаңы демделген эспрессо жана устанын кылдат тууралоосу.',
-      addressTitle: 'Эркиндик бульвары, 42',
-      addressSub: 'Токтогул көчөсү менен кесилиши · Короодон ыңгайлуу унаа токтотуучу жай',
+        'Шаардын көрктүү бөлүгүндөгү жарык имарат, сейрек кездешүүчү алкактарды ченөө залы, жаңы демделген эспрессо жана устанын кылдат тууралоосу.',
+      addressTitle: 'Чыңгыз Айтматов проспектиси, 39',
+      addressSub: 'Проспектиден ыңгайлуу кирүү · Коноктор үчүн унаа токтотуучу жай',
       hoursTitle: 'Күн сайын · 10:00 – 20:00',
       hoursSub: 'Суроо-талап боюнча кечки жеке ченөө 21:30га чейин',
       phoneSub: 'WhatsApp, Telegram жана оптометристке түз жазылуу',
       bookVisit: 'Сапарды брондоо',
       callBoutique: 'Бутикке чалуу',
-      mapLabel: 'Google Карта · Эркиндик бульвары, 42, Бишкек',
+      mapLabel: 'Google Карта · Чыңгыз Айтматов проспектиси, 39, Бишкек',
       mapModeAria: 'Карта режими',
       mapRoad: 'Карта',
       mapSatellite: 'Спутник',
       iframeTitle:
-        'VERRE оптика бутиги Google Картада — Бишкек, Эркиндик бульвары, 42',
-      landmark: 'Багыт: Эмен багынан 2 мүнөттүк жөө аралыкта',
+        'VERRE оптика бутиги Google Картада — Бишкек, Чыңгыз Айтматов проспектиси, 39',
+      landmark: 'Багыт: Чыңгыз Айтматов проспектиси, 39',
       openMaps: 'Google Картадан багыт алуу',
     },
     pdp: {
@@ -444,7 +444,7 @@ export const TRANSLATIONS: Record<Language, TranslationDictionary> = {
       included: 'Кошулган',
       addToCartPrefix: 'Себетке кошуу',
       deliveryNote:
-        'Бишкек боюнча акысыз жеткирүү же Эркиндик, 42 бутикинде ченөөгө брондоо',
+        'Бишкек боюнча акысыз жеткирүү же Айтматов, 39 бутикинде ченөөгө брондоо',
     },
     cart: {
       dialogAria: 'Сатып алуу себети',
@@ -474,7 +474,7 @@ export const TRANSLATIONS: Record<Language, TranslationDictionary> = {
       orderConfirmed: (num) => `${num} буйрутмасы тастыкталды`,
       thankYou: (name) => `Ыраазычылык билдиребиз, ${name}`,
       confirmedBoutiqueNote:
-        'Тандалган алкактар Эркиндик бульвары, 42 дарегиндеги бутикте брондолду. Кеңешчи сиз менен 15 мүнөттүн ичинде байланышат.',
+        'Тандалган алкактар Чыңгыз Айтматов проспектиси, 39 дарегиндеги бутикте брондолду. Кеңешчи сиз менен 15 мүнөттүн ичинде байланышат.',
       confirmedCourierNote:
         'Бутик менеджери Бишкек боюнча курьердик жеткирүүнүн ыңгайлуу убактысын макулдашуу үчүн 15 мүнөттө байланышат.',
       amountDue: 'Төлөнүүчү сумма',
@@ -482,7 +482,7 @@ export const TRANSLATIONS: Record<Language, TranslationDictionary> = {
     },
     appointment: {
       closeAria: 'Жазылуу терезесин жабуу',
-      eyebrow: 'VERRE бутики · Эркиндик бульвары, 42',
+      eyebrow: 'VERRE бутики · Чыңгыз Айтматов проспектиси, 39',
       title: 'Кабыл алууга жана ченөөгө жазылуу',
       serviceLabel: 'Сапардын форматы',
       services: [
@@ -501,12 +501,12 @@ export const TRANSLATIONS: Record<Language, TranslationDictionary> = {
       confirmedEyebrow: 'Жазылуу тастыкталды',
       confirmedTitle: (name) => `Сизди күтөбүз, ${name}`,
       dateTimeLabel: 'Күнү жана убактысы:',
-      addressLine: 'Дареги: Бишкек, Эркиндик бульвары, 42',
+      addressLine: 'Дареги: Бишкек, Чыңгыз Айтматов проспектиси, 39',
       done: 'Даяр',
     },
     footer: {
       tagline:
-        'Оптика бутики жана ZEISS кабинети · Бишкек, Эркиндик бульвары, 42',
+        'Оптика бутики жана ZEISS кабинети · Бишкек, Чыңгыз Айтматов проспектиси, 39',
       navAria: 'Төмөнкү багыттоо',
       collection: 'Алкактар топтому',
       atelier: 'ZEISS Оптометрия',
@@ -522,14 +522,14 @@ export const TRANSLATIONS: Record<Language, TranslationDictionary> = {
       collection: 'Collection',
       atelier: 'ZEISS Atelier',
       boutique: 'Boutique',
-      boutiqueMobile: 'Erkindik Boutique',
+      boutiqueMobile: 'Aitmatov 39 Boutique',
       cart: 'Bag',
       bookAppointment: 'Book Visit',
       openMenu: 'Open menu',
       closeMenu: 'Close menu',
     },
     hero: {
-      kicker: 'Bishkek · 42 Erkindik Boulevard',
+      kicker: 'Bishkek · 39 Chyngyz Aitmatov Avenue',
       title: 'The art of precise vision and quiet luxury',
       description:
         'A curated collection of Japanese titanium and Italian Mazzucchelli acetate frames, paired with a digital ZEISS optometry suite in central Bishkek.',
@@ -597,23 +597,23 @@ export const TRANSLATIONS: Record<Language, TranslationDictionary> = {
     },
     boutique: {
       eyebrow: 'Flagship Boutique in Bishkek',
-      title: 'Visit us beneath the oaks of Erkindik Boulevard',
+      title: 'Visit us at 39 Chyngyz Aitmatov Avenue',
       description:
-        'A quiet historic townhouse in the heart of Bishkek featuring a private styling salon, freshly brewed espresso, and bespoke temple fitting by our master optician.',
-      addressTitle: '42 Erkindik Boulevard',
-      addressSub: 'At Toktogul Street · Courtyard parking available',
+        'A serene townhouse in Bishkek featuring a private styling salon, freshly brewed espresso, and bespoke temple fitting by our master optician.',
+      addressTitle: '39 Chyngyz Aitmatov Avenue',
+      addressSub: 'Direct avenue access · Private guest parking available',
       hoursTitle: 'Daily · 10:00 – 20:00',
       hoursSub: 'Private evening fittings until 21:30 upon request',
       phoneSub: 'WhatsApp, Telegram, and direct optometry booking',
       bookVisit: 'Reserve a Visit',
       callBoutique: 'Call Boutique',
-      mapLabel: 'Google Maps · 42 Erkindik Boulevard, Bishkek',
+      mapLabel: 'Google Maps · 39 Chyngyz Aitmatov Avenue, Bishkek',
       mapModeAria: 'Map view mode',
       mapRoad: 'Map',
       mapSatellite: 'Satellite',
       iframeTitle:
-        'VERRE Optical Boutique on Google Maps — 42 Erkindik Boulevard, Bishkek',
-      landmark: 'Landmark: 2 minutes on foot from Oak Park',
+        'VERRE Optical Boutique on Google Maps — 39 Chyngyz Aitmatov Avenue, Bishkek',
+      landmark: 'Landmark: 39 Chyngyz Aitmatov Avenue',
       openMaps: 'Open directions in Google Maps',
     },
     pdp: {
@@ -626,7 +626,7 @@ export const TRANSLATIONS: Record<Language, TranslationDictionary> = {
       included: 'Included',
       addToCartPrefix: 'Add to Bag',
       deliveryNote:
-        'Free courier delivery in Bishkek or reserve for fitting at 42 Erkindik Blvd',
+        'Free courier delivery in Bishkek or reserve for fitting at 39 Chyngyz Aitmatov Ave',
     },
     cart: {
       dialogAria: 'Shopping Bag',
@@ -655,7 +655,7 @@ export const TRANSLATIONS: Record<Language, TranslationDictionary> = {
       orderConfirmed: (num) => `Order ${num} Confirmed`,
       thankYou: (name) => `Thank you, ${name}`,
       confirmedBoutiqueNote:
-        'Your selected frames are reserved at 42 Erkindik Boulevard. A specialist will contact you within 15 minutes.',
+        'Your selected frames are reserved at 39 Chyngyz Aitmatov Avenue. A specialist will contact you within 15 minutes.',
       confirmedCourierNote:
         'Our boutique concierge will contact you within 15 minutes to confirm your courier delivery window in Bishkek.',
       amountDue: 'Total Amount',
@@ -663,7 +663,7 @@ export const TRANSLATIONS: Record<Language, TranslationDictionary> = {
     },
     appointment: {
       closeAria: 'Close booking dialog',
-      eyebrow: 'VERRE Boutique · 42 Erkindik Boulevard',
+      eyebrow: 'VERRE Boutique · 39 Chyngyz Aitmatov Avenue',
       title: 'Book an Exam or Styling Session',
       serviceLabel: 'Appointment type',
       services: [
@@ -681,12 +681,12 @@ export const TRANSLATIONS: Record<Language, TranslationDictionary> = {
       confirmedEyebrow: 'Appointment Confirmed',
       confirmedTitle: (name) => `We look forward to seeing you, ${name}`,
       dateTimeLabel: 'Date & time:',
-      addressLine: 'Location: 42 Erkindik Boulevard, Bishkek',
+      addressLine: 'Location: 39 Chyngyz Aitmatov Avenue, Bishkek',
       done: 'Done',
     },
     footer: {
       tagline:
-        'Optical Boutique & ZEISS Suite · 42 Erkindik Boulevard, Bishkek',
+        'Optical Boutique & ZEISS Suite · 39 Chyngyz Aitmatov Avenue, Bishkek',
       navAria: 'Footer navigation',
       collection: 'Frame Collection',
       atelier: 'ZEISS Optometry',

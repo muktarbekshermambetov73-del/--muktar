@@ -389,9 +389,9 @@ export const ATELIER_TABS: AtelierTabSpec[] = [
       en: 'High-precision digital optometry',
     },
     description: {
-      ru: 'Каждому клиенту в нашем салоне на бульваре Эркиндик мы уделяем 45 минут. Бесконтактная система ZEISS Visufit строит 3D-модель посадки оправы с учётом вертексного расстояния и межзрачковой асимметрии.',
-      ky: 'Эркиндик бульварындагы салонубузда ар бир кардарга 45 мүнөт бөлүнөт. Контактсыз ZEISS Visufit системасы вертекс аралыгын жана карек асимметриясын эске алуу менен алкактын 3D-моделин түзөт.',
-      en: 'Every guest at our Erkindik Boulevard salon receives an unhurried 45-minute examination. Contactless ZEISS Visufit imaging maps frame fit and pupillary geometry in 3D.',
+      ru: 'Каждому клиенту в нашем салоне на проспекте Чынгыза Айтматова, 39 мы уделяем 45 минут. Бесконтактная система ZEISS Visufit строит 3D-модель посадки оправы с учётом вертексного расстояния и межзрачковой асимметрии.',
+      ky: 'Чыңгыз Айтматов проспектиси, 39 дарегиндеги салонубузда ар бир кардарга 45 мүнөт бөлүнөт. Контактсыз ZEISS Visufit системасы вертекс аралыгын жана карек асимметриясын эске алуу менен алкактын 3D-моделин түзөт.',
+      en: 'Every guest at our 39 Chyngyz Aitmatov Avenue salon receives an unhurried 45-minute examination. Contactless ZEISS Visufit imaging maps frame fit and pupillary geometry in 3D.',
     },
     metrics: [
       {

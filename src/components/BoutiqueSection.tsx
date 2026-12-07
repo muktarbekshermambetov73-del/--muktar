@@ -17,12 +17,14 @@ export function BoutiqueSection({
     import.meta.env.VITE_GOOGLE_MAPS_API_KEY as string | undefined
   )?.trim();
 
+  const coordinates = '42.847289,74.585726';
+
   const embedUrl = apiKey
     ? (() => {
         const params = new URLSearchParams({
           key: apiKey,
-          q: 'Erkindik Boulevard 42, Bishkek, Kyrgyzstan',
-          zoom: '16',
+          q: coordinates,
+          zoom: '17',
           maptype: mapType,
           language: lang,
           region: 'KG',
@@ -30,9 +32,9 @@ export function BoutiqueSection({
         });
         return `https://www.google.com/maps/embed/v1/place?${params.toString()}`;
       })()
-    : `https://maps.google.com/maps?q=42.8746,74.6075&t=${
+    : `https://maps.google.com/maps?q=${coordinates}&t=${
         mapType === 'satellite' ? 'k' : 'm'
-      }&z=16&hl=${lang}&output=embed`;
+      }&z=17&hl=${lang}&output=embed`;
 
   return (
     <section id="boutique" className="py-16 lg:py-24 border-b border-[#DFDDD6]">
@@ -163,7 +165,7 @@ export function BoutiqueSection({
               <div className="pt-2 flex flex-wrap items-center justify-between gap-2 text-[12px] text-[#5C5A55]">
                 <span>{t.landmark}</span>
                 <a
-                  href="https://maps.google.com/?q=42.8746,74.6075"
+                  href={`https://maps.google.com/?q=${coordinates}`}
                   target="_blank"
                   rel="noopener noreferrer"
                   className="underline underline-offset-4 hover:text-[#141413] transition-colors"
